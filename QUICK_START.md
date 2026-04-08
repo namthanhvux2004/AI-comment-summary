@@ -2,7 +2,7 @@
 
 ## Setup & Installation
 Lưu ý: Dùng và tạo .venv với Python 3.11
-Tạo 1 folder trống tên "model"
+Tạo 1 folder trống tên "models"
 ### 1. Install Dependencies
 ```bash
 cd "T5 Summarizer"
